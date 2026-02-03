@@ -26,3 +26,5 @@ Fun fact:
 
 I enjoy exploring new technologies.
 
+favourite computer language - python
+
